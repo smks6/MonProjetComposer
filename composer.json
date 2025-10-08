@@ -1,0 +1,6 @@
+{
+    "name": "smaks/mon-projet-composer",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
